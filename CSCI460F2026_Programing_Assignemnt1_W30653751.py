@@ -1,8 +1,8 @@
 ######################################################
-#  Student Name: <Will Benoit>
+#  Student Name: Will Benoit
 #  Course Code: CSCI 460 -- Fall 2026
-#  Assignment Due Date: <10/25/26>
-#  GitHub Link: <enter the link to your GitHub repository>
+#  Assignment Due Date: 10/25/26
+#  GitHub Link: https://github.com/WillBenoit/460_projects/tree/main
 ######################################################
 
 import numpy as np
